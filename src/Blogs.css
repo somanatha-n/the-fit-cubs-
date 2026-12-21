@@ -1,0 +1,310 @@
+
+.blogs-page {
+  width: 100%;
+  color: #183326;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Welcome Hero */
+
+.blogs-hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: #f1f8ed;
+}
+
+.blogs-label {
+  color: #299653;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.blogs-hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  margin: 18px 0;
+  color: #173d29;
+}
+
+.blogs-hero h1 span {
+  color: #f3a629;
+}
+
+.blogs-hero p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 17px;
+  color: #66766b;
+}
+
+.blogs-icon {
+  font-size: 35px;
+  margin-top: 25px;
+}
+
+/* Cricket Banner */
+
+.cricket-blog-banner {
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  padding: 65px 9%;
+  background:
+    linear-gradient(90deg, rgba(7, 35, 20, 0.9), rgba(7, 35, 20, 0.15)),
+    url("https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=1800")
+    center/cover no-repeat;
+}
+
+.cricket-banner-content {
+  max-width: 650px;
+  color: white;
+}
+
+.cricket-tag,
+.cricket-small-heading {
+  color: #f4a62a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cricket-banner-content h2 {
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.1;
+  margin: 20px 0;
+  color: white;
+}
+
+.cricket-banner-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 520px;
+  color: #f2f2f2;
+}
+
+.cricket-read-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 28px;
+  background: #f4a62a;
+  color: #173323;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.cricket-read-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* Introduction */
+
+.cricket-story {
+  padding: 90px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.cricket-story-image img,
+.cricket-skills-image img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.cricket-story-content h2,
+.cricket-skills-content h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin: 18px 0;
+  color: #173d29;
+}
+
+.cricket-story-content h2 span {
+  display: block;
+  color: #31945a;
+}
+
+.cricket-story-content p,
+.cricket-skills-content p {
+  color: #68756c;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* Benefits */
+
+.cricket-benefits {
+  padding: 85px 9%;
+  background: #f4f8f3;
+}
+
+.cricket-section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.cricket-section-heading span {
+  color: #299653;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cricket-section-heading h2 {
+  font-size: 40px;
+  margin: 15px 0;
+  color: #173d29;
+}
+
+.cricket-section-heading p {
+  color: #718075;
+}
+
+.cricket-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.cricket-benefit-card {
+  background: white;
+  padding: 30px 23px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.cricket-benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.cricket-benefit-icon {
+  font-size: 40px;
+}
+
+.cricket-benefit-card h3 {
+  font-size: 19px;
+  color: #173d29;
+  margin: 18px 0 10px;
+}
+
+.cricket-benefit-card p {
+  color: #718075;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* Skills */
+
+.cricket-skills {
+  padding: 90px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.cricket-skills-content ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.cricket-skills-content li {
+  padding: 11px 0;
+  color: #315d40;
+  font-weight: 600;
+}
+
+/* CTA */
+
+.cricket-blog-cta {
+  text-align: center;
+  padding: 85px 20px;
+  background: #173d29;
+  color: white;
+}
+
+.cricket-blog-cta span {
+  color: #f4a62a;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cricket-blog-cta h2 {
+  max-width: 750px;
+  margin: 20px auto;
+  font-size: 40px;
+}
+
+.cricket-blog-cta p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  color: #e0e9e2;
+}
+
+.cricket-blog-cta a {
+  display: inline-block;
+  margin-top: 25px;
+  background: #f4a62a;
+  color: #173323;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.cricket-blog-cta a:hover {
+  background: white;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .cricket-story,
+  .cricket-skills {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+  }
+
+  .cricket-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .blogs-hero {
+    padding: 65px 20px;
+  }
+
+  .cricket-blog-banner {
+    min-height: 430px;
+    padding: 45px 7%;
+  }
+
+  .cricket-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cricket-section-heading h2,
+  .cricket-story-content h2,
+  .cricket-skills-content h2,
+  .cricket-blog-cta h2 {
+    font-size: 30px;
+  }
+
+  .cricket-story-image img,
+  .cricket-skills-image img {
+    height: 280px;
+  }
+}
